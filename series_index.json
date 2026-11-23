@@ -1,6 +1,6 @@
 {
   "type": "series",
-  "total": 3782,
+  "total": 3792,
   "chunks": 4,
   "files": [
     "series_01.json",
@@ -9,10 +9,10 @@
     "series_04.json"
   ],
   "items_per_chunk": [
-    1080,
-    1509,
-    1090,
-    103
+    1032,
+    1539,
+    1068,
+    153
   ],
-  "version": 119
+  "version": 120
 }

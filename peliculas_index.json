@@ -1,14 +1,14 @@
 {
   "type": "peliculas",
-  "total": 17882,
+  "total": 17919,
   "chunks": 2,
   "files": [
     "peliculas_01.json",
     "peliculas_02.json"
   ],
   "items_per_chunk": [
-    10742,
-    7140
+    10720,
+    7199
   ],
-  "version": 119
+  "version": 120
 }
