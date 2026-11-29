@@ -1,10 +1,497 @@
 {
   "type": "peliculas",
-  "total": 17919,
-  "version": 120,
+  "total": 17946,
+  "version": 121,
   "chunk": 2,
   "chunks_total": 2,
   "items": [
+    {
+      "id": "p_524348",
+      "tmdb_id": 524348,
+      "nombre": "The Report",
+      "poster": "https://image.tmdb.org/t/p/w500/8HCILVTkEqmOY0TZ1MycbwcXwyj.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/343x2zb6pg9a",
+          "voesx": "https://voe.sx/e/qlaplatpwn74"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/bi5j3qm31mau"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/ykcifiqt6jpz"
+        }
+      }
+    },
+    {
+      "id": "p_25252",
+      "tmdb_id": 25252,
+      "nombre": "Thicker Than Water",
+      "poster": "https://image.tmdb.org/t/p/w500/qUoaer5QUrhlOkXD6G9Io0mcjQs.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-f4ooxo8aoqg3.html"
+        }
+      }
+    },
+    {
+      "id": "p_606856",
+      "tmdb_id": 606856,
+      "nombre": "Togo",
+      "poster": "https://image.tmdb.org/t/p/w500/921q4gPNN4J6UxvKaw6SCNBe3F8.jpg",
+      "calidad": "4K",
+      "generos": [
+        "aventura",
+        "familia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/2hbkj5m8txve",
+          "fastream": "https://fastream.to/embed-ascbu3jre532.html",
+          "voesx": "https://voe.sx/e/8t1hyhkccleg"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-wwt24diwgcdn.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/4a9e87rvjuya",
+          "voesx": "https://voe.sx/e/vf9vskrqjbip"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/o7y6ebooa9g1",
+          "voesx": "https://voe.sx/e/dwaaggkvrfd8"
+        }
+      }
+    },
+    {
+      "id": "p_517148",
+      "tmdb_id": 517148,
+      "nombre": "Una gran mujer (Beanpole)",
+      "poster": "https://image.tmdb.org/t/p/w500/zGd9wa46fk7oGfCOE1qDCvfdCp2.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ahk033tly11b.html"
+        }
+      }
+    },
+    {
+      "id": "p_501907",
+      "tmdb_id": 501907,
+      "nombre": "Un amigo extraordinario",
+      "poster": "https://image.tmdb.org/t/p/w500/u4gf0iVi6J2l9FDH1w0V0qdLQ47.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/udw3bjvpgnzo"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/u7rsbm2f3f5h"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/88xdj7f6tyyb"
+        }
+      }
+    },
+    {
+      "id": "p_587693",
+      "tmdb_id": 587693,
+      "nombre": "Un príncipe de Navidad: Bebé real",
+      "poster": "https://image.tmdb.org/t/p/w500/aBI8CcMVaiTSS28n34uAx7ZVit2.jpg",
+      "calidad": "HD",
+      "generos": [
+        "romance",
+        "familia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-q3s2caeycb25.html"
+        }
+      }
+    },
+    {
+      "id": "p_427045",
+      "tmdb_id": 427045,
+      "nombre": "Una boda en diciembre",
+      "poster": "https://image.tmdb.org/t/p/w500/bSMbRlQkMrHyB71B4gA5oEK5Uh.jpg",
+      "calidad": "HD",
+      "generos": [
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-a2x3we5itbc4.html"
+        }
+      }
+    },
+    {
+      "id": "p_655223",
+      "tmdb_id": 655223,
+      "nombre": "Torzón y Tanga (Mi adorable salvaje)",
+      "poster": "https://image.tmdb.org/t/p/w500/iK2v9rFbTdYR8ARIZacA6HzV05x.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ynuwtua5ugny.html"
+        }
+      }
+    },
+    {
+      "id": "p_487611",
+      "tmdb_id": 487611,
+      "nombre": "Una íntima convicción",
+      "poster": "https://image.tmdb.org/t/p/w500/uKB5GwBEHeVCcRy05000xTkTB2S.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-khdmf8zusfk5.html"
+        }
+      }
+    },
+    {
+      "id": "p_634336",
+      "tmdb_id": 634336,
+      "nombre": "Uncanny Annie",
+      "poster": "https://image.tmdb.org/t/p/w500/ofJTmVJb3Wz55xkkGeEcIYWQlgS.jpg",
+      "calidad": "HD",
+      "generos": [
+        "terror",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-tpbmfke63cya.html"
+        }
+      }
+    },
+    {
+      "id": "p_631404",
+      "tmdb_id": 631404,
+      "nombre": "Animadora secreta",
+      "poster": "https://image.tmdb.org/t/p/w500/vdN72pwqNmwGcpfSrIW8Y8Vt5Qx.jpg",
+      "calidad": "HD",
+      "generos": [
+        "crimen",
+        "drama",
+        "misterio"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-e6vfrc2hwikm.html"
+        }
+      }
+    },
+    {
+      "id": "p_405177",
+      "tmdb_id": 405177,
+      "nombre": "Dónde estás, Bernadette",
+      "poster": "https://image.tmdb.org/t/p/w500/b3pTOf9g2MExrzjVpH1y2dOF855.jpg",
+      "calidad": "4K",
+      "generos": [
+        "comedia",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-gbi1cjp20uvb.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-hp82j23hn912.html"
+        }
+      }
+    },
+    {
+      "id": "p_569133",
+      "tmdb_id": 569133,
+      "nombre": "Mujeres de la mafia 2",
+      "poster": "https://image.tmdb.org/t/p/w500/tBSrgbnPwWMjLTlbEjvtPr801ca.jpg",
+      "calidad": "HD",
+      "generos": [
+        "accion",
+        "drama",
+        "crimen"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-is35l2fg24b3.html"
+        }
+      }
+    },
+    {
+      "id": "p_529250",
+      "tmdb_id": 529250,
+      "nombre": "Sí, quiero",
+      "poster": "https://image.tmdb.org/t/p/w500/bGucFJGHeTqrK5Au4rYFzaZ8JIz.jpg",
+      "calidad": "HD",
+      "generos": [
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-des2iztfyip0.html"
+        }
+      }
+    },
+    {
+      "id": "p_587981",
+      "tmdb_id": 587981,
+      "nombre": "Yo, mi mujer y mi mujer muerta",
+      "poster": "https://image.tmdb.org/t/p/w500/1MiMQsE90f5yCbXUsaRuFae6mqv.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-31opslspwjvx.html"
+        }
+      }
+    },
+    {
+      "id": "p_1527616",
+      "tmdb_id": 1527616,
+      "nombre": "All Good",
+      "poster": "https://image.tmdb.org/t/p/w500/iBAYNtvRul763FH4K9JunAeZtaS.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-r01xx5d8iv26.html"
+        }
+      }
+    },
+    {
+      "id": "p_206647",
+      "tmdb_id": 206647,
+      "nombre": "Spectre",
+      "poster": "https://image.tmdb.org/t/p/w500/8NCrCV6tR0Uafp8eVYiZbRsvrAv.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/tteyjxkzi7oq"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/hh6sx44b0cic"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/q5oo5zhatz4j"
+        }
+      }
+    },
+    {
+      "id": "p_496743",
+      "tmdb_id": 496743,
+      "nombre": "Aniara",
+      "poster": "https://image.tmdb.org/t/p/w500/vgmrUSmhGwWQHEYtl6gikUGDt85.jpg",
+      "calidad": "HD",
+      "generos": [
+        "ficcion",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-2pev6u1jk23q.html"
+        }
+      }
+    },
+    {
+      "id": "p_42297",
+      "tmdb_id": 42297,
+      "nombre": "Burlesque",
+      "poster": "https://image.tmdb.org/t/p/w500/kq3p49IkzVIQasmngWmPgCApXyn.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-8koruymgrrs7.html"
+        }
+      }
+    },
+    {
+      "id": "p_570992",
+      "tmdb_id": 570992,
+      "nombre": "Belmonte",
+      "poster": "https://image.tmdb.org/t/p/w500/8MIgRW3Jlj6kEHyPhpSBkez2qRh.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-7iko03izrp83.html"
+        }
+      }
+    },
+    {
+      "id": "p_438493",
+      "tmdb_id": 438493,
+      "nombre": "Becoming Bond",
+      "poster": "https://image.tmdb.org/t/p/w500/oRyVYIqegDB5rWjfloeu1Zgk332.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-2qwj0qp3oefq.html"
+        }
+      }
+    },
+    {
+      "id": "p_555657",
+      "tmdb_id": 555657,
+      "nombre": "Bajo el mismo techo",
+      "poster": "https://image.tmdb.org/t/p/w500/24VMAJjGFwtCbdGuFITklELqQuQ.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-6gu8mi3kkt8t.html"
+        }
+      }
+    },
+    {
+      "id": "p_528985",
+      "tmdb_id": 528985,
+      "nombre": "La invasión",
+      "poster": "https://image.tmdb.org/t/p/w500/ApqacZbRDKZDq3JFHgbCmYvX3vD.jpg",
+      "calidad": "4K",
+      "generos": [
+        "terror",
+        "suspenso",
+        "ficcion"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-9k8t2puvg934.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-m87zuuw0zvd5.html"
+        }
+      }
+    },
+    {
+      "id": "p_531306",
+      "tmdb_id": 531306,
+      "nombre": "Campamento alienígena",
+      "poster": "https://image.tmdb.org/t/p/w500/xrobfFPe3Qy3LBra4dyKX4onR5l.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/euem81usd2lt",
+          "voesx": "https://voe.sx/e/q8kdjgulsrsy"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/qyqur1z24uhb"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/edbjhs8h271q"
+        }
+      }
+    },
+    {
+      "id": "p_550024",
+      "tmdb_id": 550024,
+      "nombre": "Navidad En Grand Valley",
+      "poster": "https://image.tmdb.org/t/p/w500/R8O6BlBD2J8N0Z5EI6fjuWQTDS.jpg",
+      "calidad": "HD",
+      "generos": [
+        "familia",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ztvn64imkwrk.html"
+        }
+      }
+    },
+    {
+      "id": "p_269868",
+      "tmdb_id": 269868,
+      "nombre": "Chasing Happiness",
+      "poster": "https://image.tmdb.org/t/p/w500/hWTWhmbAZdyXf47z22e4icP7EPT.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-hyn0o3wyv7rr.html"
+        }
+      }
+    },
+    {
+      "id": "p_553608",
+      "tmdb_id": 553608,
+      "nombre": "Cenicienta pop",
+      "poster": "https://image.tmdb.org/t/p/w500/k0rhs5SnmastRJa2yhQK77kKczl.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/zcefo0dv44kr"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/azsrs7c8go59"
+        }
+      }
+    },
+    {
+      "id": "p_466532",
+      "tmdb_id": 466532,
+      "nombre": "Clara",
+      "poster": "https://image.tmdb.org/t/p/w500/uaWAjD4y64qkvGzgNNj9vDrjX2l.jpg",
+      "calidad": "HD",
+      "generos": [
+        "ficcion",
+        "drama",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-tjwebxg4aynu.html"
+        }
+      }
+    },
+    {
+      "id": "p_414453",
+      "tmdb_id": 414453,
+      "nombre": "Columbus",
+      "poster": "https://image.tmdb.org/t/p/w500/6tk0xmn9k5HjUeXsnhxIa94sFXP.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-5n8ry9ejqsjs.html"
+        }
+      }
+    },
     {
       "id": "p_509730",
       "tmdb_id": 509730,
@@ -13188,7 +13675,7 @@
       "tmdb_id": 431693,
       "nombre": "Espías con disfraz",
       "poster": "https://image.tmdb.org/t/p/w500/j2xcicPNXzNex47EYOfw45Dl1o0.jpg",
-      "calidad": "HD",
+      "calidad": "4K",
       "generos": [
         "animacion",
         "accion",
@@ -13199,6 +13686,9 @@
       "fuentes": {
         "español latino": {
           "fastream": "https://fastream.to/embed-2j5md7nvz9k2.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-nnnsbcdl7vee.html"
         }
       }
     },
@@ -28555,7 +29045,7 @@
       "tmdb_id": 36669,
       "nombre": "Muere otro día",
       "poster": "https://image.tmdb.org/t/p/w500/tmpgo09w8qQ8rhbA3q22PYpJcmz.jpg",
-      "calidad": "HD",
+      "calidad": "4K",
       "generos": [
         "aventura",
         "accion",
@@ -28564,6 +29054,9 @@
       "fuentes": {
         "español latino": {
           "fastream": "https://fastream.to/embed-t21yv21ez97o.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-d0ybu5jpxcem.html"
         }
       }
     },
@@ -88996,7 +89489,7 @@
       "tmdb_id": 899112,
       "nombre": "Noche de paz",
       "poster": "https://image.tmdb.org/t/p/w500/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "calidad": "HD",
+      "calidad": "4K",
       "generos": [
         "accion",
         "comedia",
@@ -89005,6 +89498,9 @@
       "fuentes": {
         "español latino": {
           "fastream": "https://fastream.to/embed-ii92sy6sio0j.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-xyimyq0hd05m.html"
         }
       }
     },

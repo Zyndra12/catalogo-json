@@ -1,10 +1,1500 @@
 {
   "type": "series",
-  "total": 3792,
-  "version": 120,
+  "total": 3802,
+  "version": 121,
   "chunk": 1,
   "chunks_total": 4,
   "items": [
+    {
+      "id": "s_2098",
+      "tmdb_id": 2098,
+      "nombre": "Batman: La Serie Animada",
+      "poster": "https://image.tmdb.org/t/p/w500/gcOV7JFbJpNqH8mzSuL8jG1WVy4.jpg",
+      "categorias": [
+        "accion",
+        "misterio",
+        "drama",
+        "serie",
+        "animacion"
+      ],
+      "temporadas": {
+        "4": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-20lzodgga37m.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-sawntqdqbw2n.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-4s5wqi06f3pe.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pgsh3zwlf01t.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-cqqtit8rlka4.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-hmna0qhtrav0.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xj8rgh6m03fp.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-vad8trmi6b5y.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-qv0sd0tvl7es.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-y9528a1lbrui.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-n17w1ouzbctw.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-om7lw00hujcr.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-7a1kz2wxh5uo.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ybhrv4j5rdmu.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-qf34rppaavsq.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-jz7wm6je3yez.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-mwmttu4czohy.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-gqijpbf0ish9.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-c9gep1hh88ds.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-lihfmsvoruya.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-08yxg0ggwleh.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-fygoys6wl98s.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wzzl7xky0yo6.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-om9na7rja5t3.html"
+            }
+          }
+        },
+        "2": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ukx4ppykiim8.html"
+            }
+          },
+          "26": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-sf31fvidago8.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-c09fywe68gnp.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-nhr3fyi6unse.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-cet8i305y4n8.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-9cpb1gvcag6d.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-vyooocw5fo04.html"
+            }
+          },
+          "25": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-t543hx9hx906.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-oqh4tdwalkgx.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-orckodxh1adw.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-biieo7v5j5x9.html"
+            }
+          },
+          "27": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-99dchqi5cstk.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ym2wdn4faw12.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-dj7c0qo1d6pv.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xw1opmi8hc6b.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-5y7oteddznyy.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-53fb14kzac7l.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-h9eyi33n6gkn.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-e8lnulm0z5tc.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-uzvs4tsbcu3k.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ytlczuls26es.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-68ht1lyglszv.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-96x199hendqf.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-sdagm9wz1c73.html"
+            }
+          },
+          "28": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ls38pxlinze9.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-unkqw9taqdl3.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0ofuu1vgs4k1.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-srubeaew88jl.html"
+            }
+          }
+        },
+        "1": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-30r4wz4mwdiy.html"
+            }
+          },
+          "26": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-htm5jtskz3ti.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-48i81fe0ru9n.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0omy7luqkf5r.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-18lvbp8ylrip.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xtdqy41zfd8y.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-tlhrh6pyc37a.html"
+            }
+          },
+          "25": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-nvbtn19ipsf0.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-zgsx7ysuu0xr.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-dn5gjiqwui3q.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3ol0s8tu5i9n.html"
+            }
+          },
+          "27": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2jzvadpyln1g.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-dnltft1n3o1l.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-luj2m6v15gov.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-clx877w68fuu.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-yhhmk13hnphm.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-i56o0uf2xuzr.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ibyglpojdedg.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2jmzmpssvqxa.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ymsekoe39tou.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3y67hvxkq37y.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-clwk65c93hnv.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3x3t380b097d.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ajiuxgu79t3n.html"
+            }
+          },
+          "28": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-g7mydye7kf8y.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3x2ykvmc2iux.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-dufmr3n7tenj.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wyt9mqc1c8l2.html"
+            }
+          }
+        },
+        "3": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-oritk7or5lkt.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2iv3r4p8vy4h.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-uwhgf38vd5wn.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2406fgrf5t08.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-5jjtvdkfp0ta.html"
+            }
+          },
+          "25": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-7u55vp2ct5x8.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2zwiarc2yfyn.html"
+            }
+          },
+          "27": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-tb99jj7eusm9.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-uya9corfuyct.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-plxpw150ek79.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-5ngu91gvw1kk.html"
+            }
+          },
+          "29": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ovw1zukhfws6.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-12sec9kkma2n.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wsy2zc9zua00.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-tpaakvg8wvca.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-rcf9u7dbf2fc.html"
+            }
+          },
+          "26": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xvqfv2t4stuv.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ob514b6ub1xj.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-htog98rdckwq.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-7myl8h5s3r7e.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pnh4jtdzd2p0.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-rgmdvhrqq5dw.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-h912ztlsccfz.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-6eyncllahqw3.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-149nv7go69ps.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-vmmhk1g04xwz.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0fstn6ue0xxd.html"
+            }
+          },
+          "28": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xlua5yq6ovxj.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pc6t5w5rrr7t.html"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_15804",
+      "tmdb_id": 15804,
+      "nombre": "El intrépido Batman",
+      "poster": "https://image.tmdb.org/t/p/w500/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
+      "categorias": [
+        "animacion",
+        "accion",
+        "serie",
+        "ficcion"
+      ],
+      "temporadas": {
+        "2": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-z9aygtx9iynu.html"
+            }
+          },
+          "26": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pqbrpcb3c4sf.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-u3mt8rirxowi.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-653wq8h1pzb4.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-f3no59int7bb.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-s0fzo2xs8ari.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-crujbxtpb435.html"
+            }
+          },
+          "25": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wpafyodn8ose.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-gx6mz8mfpnb9.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ibjcjochi37i.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-9kpq05qb5pop.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-p6bgomjic8e6.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-epxhqrw0kx1d.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-k6sj3j8voh4k.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-5kyb38os0vu1.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-aw3w35ykvzar.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-k5ahh1i7elbh.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3w72jcum66r0.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-muegts220v3z.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-i2tf4oox2l92.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-oh5dqvzyi3vr.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-eq0t33h5vx7y.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ai9kw8qpjst8.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-1bfkis9hbavn.html"
+            }
+          }
+        },
+        "1": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ieksg844deyr.html"
+            }
+          },
+          "26": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-nqh2uyn8fdyi.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-h6xkf3owhszu.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-b8o0sv4x0l2f.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-x288ojon3zwx.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2tl7pazq48iw.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-qfe2kfrow4iz.html"
+            }
+          },
+          "25": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ofhqqg9umzoy.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-vlaziq7ypmt3.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-mno4wdbf8aj1.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-4lh0w7s0nprn.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-esgi3w4heg4j.html"
+            }
+          },
+          "23": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-nmfumgfhebqm.html"
+            }
+          },
+          "21": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-d7a080la2abs.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-g3va4z74i1uz.html"
+            }
+          },
+          "20": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0h7nzfawhoue.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-swsl58xk1yiq.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0f223cakkz0u.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-tvgi6fttxp9i.html"
+            }
+          },
+          "24": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-5k3mi4rpfad8.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-mjq62lwanuck.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-q8vchyxmq1hm.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xn34i72b6h9i.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wpryu5q1b90k.html"
+            }
+          },
+          "22": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-2knxzocfivaj.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pxr87jpko651.html"
+            }
+          }
+        },
+        "3": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3q9m84cr351u.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-yq0qwm63fw15.html"
+            }
+          },
+          "2": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-utcblfrjj94e.html"
+            }
+          },
+          "9": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-suzhayuwlhco.html"
+            }
+          },
+          "1": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-nhcbsezvuo1y.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-qoqh317zbj3q.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-pt3jziwr9pqh.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ed6pkel137qr.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-0ee6n98vabge.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-48anes924jns.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-uljpqv61pyj3.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-1bakndhvfb5i.html"
+            }
+          },
+          "3": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-4f6d837y284b.html"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_300523",
+      "tmdb_id": 300523,
+      "nombre": "El camino azul",
+      "poster": "https://image.tmdb.org/t/p/w500/knb9JmYjCpBfMxFRfGhslV8fzxV.jpg",
+      "categorias": [
+        "misterio",
+        "serie",
+        "crimen"
+      ],
+      "temporadas": {
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/cetzzk854hwc",
+              "vidara": "https://vidara.to/e/jl7WlxmZ56O5y",
+              "voesx": "https://voe.sx/e/z4ej9akxwwmt",
+              "vidhide": "https://vidhidepro.com/v/70ahp7k28yzs"
+            }
+          },
+          "8": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/1h36nljmt6xw",
+              "vidara": "https://vidara.to/e/aNYn21UbIYh2W",
+              "voesx": "https://voe.sx/e/dqd01h0bgjhl",
+              "vidhide": "https://vidhidepro.com/v/lefce87e6ib9"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/upswyabizguy",
+              "vidara": "https://vidara.to/e/KiHLNWPLg9KIq",
+              "voesx": "https://voe.sx/e/guf7sugypsbt",
+              "vidhide": "https://vidhidepro.com/v/kjxbfi03ph5t"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/pcqbabcxuu3r",
+              "vidara": "https://vidara.to/e/KXWMaqcj5zxDy",
+              "voesx": "https://voe.sx/e/n2ifmfkvs6ot",
+              "vidhide": "https://vidhidepro.com/v/rye3f7nkypm3"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/uqa78x8bbjqk",
+              "vidara": "https://vidara.to/e/oLwKUKFHUy3eo",
+              "voesx": "https://voe.sx/e/hx94zwwyvfqr",
+              "vidhide": "https://vidhidepro.com/v/5990lhmzddva"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/l1gfqkywq8mk",
+              "vidara": "https://vidara.to/e/AmX1IaBCgK2Nx",
+              "voesx": "https://voe.sx/e/mfnwexizghhn",
+              "vidhide": "https://vidhidepro.com/v/x1k49n6d8gl3"
+            }
+          },
+          "7": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/khv1fo68tr1y",
+              "vidara": "https://vidara.to/e/IP6DaoWrml5XS",
+              "voesx": "https://voe.sx/e/6ttjugh8lcet",
+              "vidhide": "https://vidhidepro.com/v/ugiopskbb00x"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/i1gb7q28ponc",
+              "vidara": "https://vidara.to/e/65WvE0altV2ds",
+              "voesx": "https://voe.sx/e/kvucg2xqlazk",
+              "vidhide": "https://vidhidepro.com/v/eb97ngr3jac7"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_340615",
+      "tmdb_id": 340615,
+      "nombre": "Los juicios de Karen Read",
+      "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "categorias": [
+        "drama",
+        "serie",
+        "documental",
+        "crimen"
+      ],
+      "temporadas": {
+        "1": {
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/prvtuvcfe9bx",
+              "voesx": "https://voe.sx/e/ilf5zzyinvxg",
+              "vidhide": "https://vidhidepro.com/v/77md3n6xkqe9"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/0tij7tyok7zm",
+              "voesx": "https://voe.sx/e/nal9fren0rs7",
+              "vidhide": "https://vidhidepro.com/v/iv84kf9yhp6t"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/htlr8pd2g16u",
+              "voesx": "https://voe.sx/e/gybnkv6cg9zj",
+              "vidhide": "https://vidhidepro.com/v/qrzh00xo71lq"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_282696",
+      "tmdb_id": 282696,
+      "nombre": "Ravalear",
+      "poster": "https://image.tmdb.org/t/p/w500/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
+      "categorias": [
+        "serie",
+        "drama"
+      ],
+      "temporadas": {
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/ob44z0julxfo",
+              "vidara": "https://vidara.to/e/PFd2AwmxB5zN2",
+              "voesx": "https://voe.sx/e/6uxfautoww6c",
+              "vidhide": "https://vidhidepro.com/v/04gqmm6er26z"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/r0e9dnu5999a",
+              "vidara": "https://vidara.to/e/zIRAWagAb3lzZ",
+              "voesx": "https://voe.sx/e/gb77pixshxof",
+              "vidhide": "https://vidhidepro.com/v/bud69f9hjkzi"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/l7jm2c6nnh3x",
+              "vidara": "https://vidara.to/e/BIVzfjSqgFcHS",
+              "voesx": "https://voe.sx/e/xaddck6wslzr",
+              "vidhide": "https://vidhidepro.com/v/y7gygkr3s6az"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/o9rojosolp7n",
+              "vidara": "https://vidara.to/e/4dIwulukyJfcN",
+              "voesx": "https://voe.sx/e/twgzlh9i0ncn",
+              "vidhide": "https://vidhidepro.com/v/i94cngrgrs3v"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/htp6fda895yv",
+              "vidara": "https://vidara.to/e/qGmJYFOw4NTAP",
+              "voesx": "https://voe.sx/e/ie4vovfj7jca",
+              "vidhide": "https://vidhidepro.com/v/kzoeefet71am"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/8vaphkonr2k1",
+              "vidara": "https://vidara.to/e/ERsc71sWh3FcM",
+              "voesx": "https://voe.sx/e/sim4byujcv94",
+              "vidhide": "https://vidhidepro.com/v/whveafdzcsgz"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_222598",
+      "tmdb_id": 222598,
+      "nombre": "LOL: Last One Laughing Argentina",
+      "poster": "https://image.tmdb.org/t/p/w500/jMq6SAdD3wIjCsfzSvQU682sPk9.jpg",
+      "categorias": [
+        "serie",
+        "comedia"
+      ],
+      "temporadas": {
+        "2": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/93syy7g85bjf",
+              "voesx": "https://voe.sx/e/ldkgtt5xtnff",
+              "vidhide": "https://vidhidepro.com/v/gwdgylmuptx6"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/lia8u5eh68z4",
+              "voesx": "https://voe.sx/e/ky3xpvkmtd45",
+              "vidhide": "https://vidhidepro.com/v/etcpm2czh1u9"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/d1dno1cns6za",
+              "voesx": "https://voe.sx/e/9suxaikfjccg",
+              "vidhide": "https://vidhidepro.com/v/3c008f3d8de7"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5m9wpx7skory",
+              "voesx": "https://voe.sx/e/peompdftjltk",
+              "vidhide": "https://vidhidepro.com/v/xym1zblj07f2"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/7xe5smhwrx91",
+              "voesx": "https://voe.sx/e/ryrqbqcuzcoj",
+              "vidhide": "https://vidhidepro.com/v/yb7ow5tlai90"
+            }
+          }
+        },
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5n68vrh7hzti",
+              "streamtape": "https://streamtape.com/e/ezVl83ZeMvfYBvb"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamtape": "https://streamtape.com/e/ggPz3DR8rPfqdd1"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/u6ny675w3hrz",
+              "streamtape": "https://streamtape.com/e/2VyqmYmvodCZwMk"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamtape": "https://streamtape.com/e/bZ0YAYbGOVHdXp"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamtape": "https://streamtape.com/e/gjyBYKQBbKfqD2d"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/xtutti8n2fv7",
+              "streamtape": "https://streamtape.com/e/9l73dqrkxquaQlB"
+            }
+          }
+        },
+        "3": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5udvr604yk68",
+              "voesx": "https://voe.sx/e/1ddxmmhbgmgy"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/lzdueunxbec5",
+              "voesx": "https://voe.sx/e/sizjkjomxsmt",
+              "vidhide": "https://vidhidepro.com/v/ft3k1ttv9j4s"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/1nc8wuh7uj2h",
+              "voesx": "https://voe.sx/e/jfpnvhnh4oxp",
+              "vidhide": "https://vidhidepro.com/v/g5xjdgw7qop6"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5g4rca0me7pj",
+              "voesx": "https://voe.sx/e/ueivhmdwhfvn"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/adcgk8vm97e3",
+              "voesx": "https://voe.sx/e/ryeownstsdmo"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/biz21fdeuo2u",
+              "voesx": "https://voe.sx/e/rmnry2ectlw7",
+              "vidhide": "https://vidhidepro.com/v/k5ag1h9dxof4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_290826",
+      "tmdb_id": 290826,
+      "nombre": "DIG",
+      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "categorias": [
+        "serie",
+        "comedia"
+      ],
+      "temporadas": {
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5j57g87rpclm",
+              "voesx": "https://voe.sx/e/qzi5dplf8cld",
+              "vidhide": "https://vidhidepro.com/v/6z7z2gfpn3ph"
+            }
+          },
+          "8": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/6buqjlagsq64",
+              "voesx": "https://voe.sx/e/2wmlxpnfs9bp",
+              "vidhide": "https://vidhidepro.com/v/squerq8qb1kz"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/596wlf36ujn8",
+              "voesx": "https://voe.sx/e/dluzoonq9u5w",
+              "vidhide": "https://vidhidepro.com/v/66zigv9281nn"
+            }
+          },
+          "9": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/v12380ypi0cm",
+              "voesx": "https://voe.sx/e/x0lowh7ciig3",
+              "vidhide": "https://vidhidepro.com/v/7a85j9hnu9q0"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/aekona9xy67l",
+              "voesx": "https://voe.sx/e/p4h0pmpj96ee",
+              "vidhide": "https://vidhidepro.com/v/7m2ffsv2f79r"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/5zrl6nffnhyl",
+              "voesx": "https://voe.sx/e/f2drysz5n8ro",
+              "vidhide": "https://vidhidepro.com/v/5hf1x8wo9cta"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/7du80vqz8pmy",
+              "voesx": "https://voe.sx/e/cgsdsvngvjbm",
+              "vidhide": "https://vidhidepro.com/v/5qgyxhib33fi"
+            }
+          },
+          "10": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/vx587g4zg7sc",
+              "voesx": "https://voe.sx/e/zs7gj9nsrkad",
+              "vidhide": "https://vidhidepro.com/v/pyfqtwvotvp1"
+            }
+          },
+          "7": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/lmcxsdztpt2l",
+              "voesx": "https://voe.sx/e/xli2wbw3co7i",
+              "vidhide": "https://vidhidepro.com/v/kfybdnudq629"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/np1hfcpf7pq4",
+              "voesx": "https://voe.sx/e/pltlfgv1cdsu",
+              "vidhide": "https://vidhidepro.com/v/cuipxssoawmf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_336241",
+      "tmdb_id": 336241,
+      "nombre": "Como cargarse el Diwali: Los padres de ellos",
+      "poster": "https://image.tmdb.org/t/p/w500/hReYRgLBRGqPw9qsYsBs908hEbO.jpg",
+      "categorias": [
+        "serie",
+        "comedia"
+      ],
+      "temporadas": {
+        "1": {
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/08gs0c4lbb8a",
+              "voesx": "https://voe.sx/e/qfjoljlwopob",
+              "vidhide": "https://vidhidepro.com/v/2tckeoni6rup"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/mf8ffgoordwb",
+              "voesx": "https://voe.sx/e/s6uulzwnsqs3",
+              "vidhide": "https://vidhidepro.com/v/op4kt21eczwb"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/g1peh3tsxhef",
+              "voesx": "https://voe.sx/e/fdz7b4jzchql",
+              "vidhide": "https://vidhidepro.com/v/hqvqwzangk7j"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_171802",
+      "tmdb_id": 171802,
+      "nombre": "Blade Runner 2099",
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "categorias": [
+        "ficcion",
+        "serie",
+        "drama"
+      ],
+      "temporadas": {
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/fx580npbi3dq",
+              "vimeos": "https://vimeos.net/embed-auhdiqbnsw15.html",
+              "vidara": "https://vidara.to/e/1eJEI3xrys2RM",
+              "voesx": "https://voe.sx/e/zichwq2gfwnn",
+              "vidhide": "https://vidhidepro.com/v/r1j18mzesa4g"
+            }
+          },
+          "8": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/dia9fxzp1tqy",
+              "vimeos": "https://vimeos.net/embed-trjwknkmg7z4.html",
+              "vidara": "https://vidara.to/e/w0SFwXJhA8ot2",
+              "voesx": "https://voe.sx/e/wkpjpisamazn",
+              "vidhide": "https://vidhidepro.com/v/kaw1mp8lasaw"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/7rba5m8cm1fy",
+              "vimeos": "https://vimeos.net/embed-7f92y89mtbz5.html",
+              "vidara": "https://vidara.to/e/kDaByH3nJ56dJ",
+              "voesx": "https://voe.sx/e/rmrjc85keh1h",
+              "vidhide": "https://vidhidepro.com/v/tpr58yno2c3l"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/yequm5voz9hn",
+              "vimeos": "https://vimeos.net/embed-clbqm7zcnzn7.html",
+              "voesx": "https://voe.sx/e/hrzcjjlobbvz",
+              "vidhide": "https://vidhidepro.com/v/ujehhra9xu5o"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/dvftyu829tai",
+              "vimeos": "https://vimeos.net/embed-gmrlsraj5882.html",
+              "vidara": "https://vidara.to/e/7Uir4zAv1JhzH",
+              "voesx": "https://voe.sx/e/fmlkt27mfffx",
+              "vidhide": "https://vidhidepro.com/v/ar3jxjswoqll"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/thuo1z8aqmvr",
+              "vimeos": "https://vimeos.net/embed-yo0d1f8ecccv.html",
+              "vidara": "https://vidara.to/e/Uan54fAEGTa3j",
+              "voesx": "https://voe.sx/e/dpwoitiehlz7",
+              "vidhide": "https://vidhidepro.com/v/f861j2mh38x7"
+            }
+          },
+          "7": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/y4sdvas9ywfu",
+              "vimeos": "https://vimeos.net/embed-zfoaedby8qnu.html",
+              "vidara": "https://vidara.to/e/JO1BjfxM9U6i0",
+              "voesx": "https://voe.sx/e/d5feq6cgweso",
+              "vidhide": "https://vidhidepro.com/v/inl8fcm92vz3"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/f3nh5chhr06v",
+              "vimeos": "https://vimeos.net/embed-ay85y7mmew35.html",
+              "vidara": "https://vidara.to/e/Yv6UzPmSJ6QLp",
+              "voesx": "https://voe.sx/e/4okkeh8tvezb",
+              "vidhide": "https://vidhidepro.com/v/oe6ylug4823j"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "s_308007",
+      "tmdb_id": 308007,
+      "nombre": "Los altruistas",
+      "poster": "https://image.tmdb.org/t/p/w500/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
+      "categorias": [
+        "serie",
+        "drama",
+        "crimen"
+      ],
+      "temporadas": {
+        "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/hbf8rs4pa73s",
+              "vidara": "https://vidara.to/e/cHRpEB1C4RmW1",
+              "voesx": "https://voe.sx/e/xqdoumpuukmy",
+              "vidhide": "https://vidhidepro.com/v/nl61rfdldvgn"
+            }
+          },
+          "8": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/f46c09u1daws",
+              "vidara": "https://vidara.to/e/G1D0ASuAOHW0K",
+              "voesx": "https://voe.sx/e/cbfsipe7j0mx",
+              "vidhide": "https://vidhidepro.com/v/glkcnooywsyd"
+            }
+          },
+          "2": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/zbp91ykimud0",
+              "vidara": "https://vidara.to/e/uIx9gq4xutLef",
+              "voesx": "https://voe.sx/e/i8eb5raykqce",
+              "vidhide": "https://vidhidepro.com/v/9uviua9188vj"
+            }
+          },
+          "1": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/hrvnzvwk7wt9",
+              "vidara": "https://vidara.to/e/GdsChMXznBAa3",
+              "voesx": "https://voe.sx/e/uira0iijgpgh",
+              "vidhide": "https://vidhidepro.com/v/j6dx98lpnrf0"
+            }
+          },
+          "6": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/sxum0wd5m8r8",
+              "vidara": "https://vidara.to/e/u8zNlecdoNgpS",
+              "voesx": "https://voe.sx/e/kqzuhapaxd9q",
+              "vidhide": "https://vidhidepro.com/v/l7u1p51a0j1f"
+            }
+          },
+          "5": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/vojdqd029muf",
+              "vidara": "https://vidara.to/e/T5muXpNxdcon0",
+              "voesx": "https://voe.sx/e/qaicyriocelp",
+              "vidhide": "https://vidhidepro.com/v/39gao0fgfhss"
+            }
+          },
+          "7": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/t2df3a81ovem",
+              "vidara": "https://vidara.to/e/Ep12gpEQENhxT",
+              "voesx": "https://voe.sx/e/wvhfvikzvdcx",
+              "vidhide": "https://vidhidepro.com/v/qg35fff6hvs8"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/k7hwrz9hx9m4",
+              "vidara": "https://vidara.to/e/nZrm1tu0snmli",
+              "voesx": "https://voe.sx/e/ov3iakvi0grp",
+              "vidhide": "https://vidhidepro.com/v/fnhqo769m3yp"
+            }
+          }
+        }
+      }
+    },
     {
       "id": "s_387",
       "tmdb_id": 387,
@@ -1996,14 +3486,19 @@
               "vimeos": "https://vimeos.net/embed-hpk4bthz3e4p.html"
             }
           },
-          "15": {
+          "24": {
             "español latino": {
-              "vimeos": "https://vimeos.net/embed-mcc3xoy8c93w.html"
+              "vimeos": "https://vimeos.net/embed-m3s7ovuzhbuo.html"
             }
           },
           "18": {
             "español latino": {
               "vimeos": "https://vimeos.net/embed-u8o9xg9rog9m.html"
+            }
+          },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-mcc3xoy8c93w.html"
             }
           },
           "13": {
@@ -2369,14 +3864,69 @@
           }
         },
         "10": {
+          "4": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-t33pzpiabhp3.html"
+            }
+          },
           "2": {
             "español latino": {
               "vimeos": "https://vimeos.net/embed-pnwmhoe8u8kg.html"
             }
           },
-          "13": {
+          "9": {
             "español latino": {
-              "vimeos": "https://vimeos.net/embed-f0etbhitbd8f.html"
+              "vimeos": "https://vimeos.net/embed-kkkhv2yypp79.html"
+            }
+          },
+          "19": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-xx6wbkczys4n.html"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-wykba01fsufp.html"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-3nj1vx6cj6l2.html"
+            }
+          },
+          "10": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-t388gzeihz8u.html"
+            }
+          },
+          "11": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-1ljy41s0o945.html"
+            }
+          },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-572ogbp6kxew.html"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-hroxt5dw7243.html"
+            }
+          },
+          "8": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-ugjq6rtzapa2.html"
+            }
+          },
+          "14": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-vhfsqcokg0f7.html"
+            }
+          },
+          "12": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-gkzp6fkycf4e.html"
             }
           },
           "1": {
@@ -2384,9 +3934,29 @@
               "vimeos": "https://vimeos.net/embed-qf6tibu36ol1.html"
             }
           },
+          "15": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-f7hhhrhv74bp.html"
+            }
+          },
+          "18": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-gjffpt2gjlk5.html"
+            }
+          },
+          "13": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-f0etbhitbd8f.html"
+            }
+          },
           "3": {
             "español latino": {
               "vimeos": "https://vimeos.net/embed-ksb2tj0ap6lu.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-jken40gmsfw2.html"
             }
           }
         },
@@ -2685,6 +4255,11 @@
               "vimeos": "https://vimeos.net/embed-bkemzetjml2k.html"
             }
           },
+          "17": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-grczz7e7jpci.html"
+            }
+          },
           "7": {
             "español latino": {
               "vimeos": "https://vimeos.net/embed-7uawbg1n9sgk.html"
@@ -2745,14 +4320,14 @@
               "vimeos": "https://vimeos.net/embed-kuxu56k99l36.html"
             }
           },
-          "16": {
-            "español latino": {
-              "vimeos": "https://vimeos.net/embed-1r0naqnuo5i6.html"
-            }
-          },
           "22": {
             "español latino": {
               "vimeos": "https://vimeos.net/embed-xzpax6pzuwtm.html"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-1r0naqnuo5i6.html"
             }
           }
         }
@@ -3992,50 +5567,50 @@
           "4": {
             "español latino": {
               "vidara": "https://vidara.to/e/UuaFizBtl26aF",
-              "voesx": "https://voe.sx/e/dd1zmikvigh2",
+              "voesx": "https://voe.sx/e/lfs4ghpvpa7j",
               "vidhide": "https://vidhidepro.com/v/sao2mlgk9lhj"
-            }
-          },
-          "7": {
-            "español latino": {
-              "vidara": "https://vidara.to/e/Ya6DucAZPMBiA",
-              "voesx": "https://voe.sx/e/mzi9ytevzdbk",
-              "vidhide": "https://vidhidepro.com/v/dicshkma76be"
             }
           },
           "2": {
             "español latino": {
               "vidara": "https://vidara.to/e/VCPxcNCZQOx5V",
-              "voesx": "https://voe.sx/e/y5qjhb9jfzic",
+              "voesx": "https://voe.sx/e/fmhhjwzxyhm9",
               "vidhide": "https://vidhidepro.com/v/8iupe0qyeg38"
+            }
+          },
+          "7": {
+            "español latino": {
+              "vidara": "https://vidara.to/e/Ya6DucAZPMBiA",
+              "voesx": "https://voe.sx/e/uvfmvtkmorxx",
+              "vidhide": "https://vidhidepro.com/v/dicshkma76be"
             }
           },
           "1": {
             "español latino": {
               "vidara": "https://vidara.to/e/TFNqtuCyP1hvS",
-              "voesx": "https://voe.sx/e/ycfg6hbqi9uo",
+              "voesx": "https://voe.sx/e/8nidzbykgm8o",
               "vidhide": "https://vidhidepro.com/v/w92izq7i6auh"
-            }
-          },
-          "6": {
-            "español latino": {
-              "vidara": "https://vidara.to/e/4HHLBTFbJXa0i",
-              "voesx": "https://voe.sx/e/oggmuodx0ipn",
-              "vidhide": "https://vidhidepro.com/v/n8374qp5vyt7"
-            }
-          },
-          "5": {
-            "español latino": {
-              "vidara": "https://vidara.to/e/lCxJ4tB6oJXon",
-              "voesx": "https://voe.sx/e/cdva8yzghggn",
-              "vidhide": "https://vidhidepro.com/v/duw65wbr4zhm"
             }
           },
           "3": {
             "español latino": {
               "vidara": "https://vidara.to/e/wh8maA85I0nVF",
-              "voesx": "https://voe.sx/e/jcbpoex70xo5",
+              "voesx": "https://voe.sx/e/a7rvjl4gmqk3",
               "vidhide": "https://vidhidepro.com/v/g4mgnrem2ezr"
+            }
+          },
+          "5": {
+            "español latino": {
+              "vidara": "https://vidara.to/e/lCxJ4tB6oJXon",
+              "voesx": "https://voe.sx/e/ga8wqoctmszs",
+              "vidhide": "https://vidhidepro.com/v/duw65wbr4zhm"
+            }
+          },
+          "6": {
+            "español latino": {
+              "vidara": "https://vidara.to/e/4HHLBTFbJXa0i",
+              "voesx": "https://voe.sx/e/k8rtoalryohk",
+              "vidhide": "https://vidhidepro.com/v/n8374qp5vyt7"
             }
           }
         }
@@ -5156,7 +6731,7 @@
               "streamwish": "https://streamwish.to/e/5v7ht0b9r5v8",
               "vimeos": "https://vimeos.net/embed-b3ruf6rrvn4p.html",
               "vidara": "https://vidara.to/e/KripFhpsqzXzh",
-              "voesx": "https://voe.sx/e/tlejkzuzhw14",
+              "voesx": "https://voe.sx/e/tip2klsktz7v",
               "vidhide": "https://vidhidepro.com/v/3rgymznhxf7g"
             }
           },
@@ -5165,7 +6740,7 @@
               "streamwish": "https://streamwish.to/e/buimom4o1wjk",
               "vimeos": "https://vimeos.net/embed-t39sct412f4w.html",
               "vidara": "https://vidara.to/e/aZRySoDb9lPo2",
-              "voesx": "https://voe.sx/e/cg65msa9wtjt",
+              "voesx": "https://voe.sx/e/kqfxhwqcmpvk",
               "vidhide": "https://vidhidepro.com/v/ibjopesf4iw3"
             }
           },
@@ -5174,7 +6749,7 @@
               "streamwish": "https://streamwish.to/e/zu5pc4zv13jh",
               "vimeos": "https://vimeos.net/embed-2gbwwr3cqgja.html",
               "vidara": "https://vidara.to/e/oIP8o66RPxj1b",
-              "voesx": "https://voe.sx/e/cvgyonswuhcm",
+              "voesx": "https://voe.sx/e/jb6jx55ylshl",
               "vidhide": "https://vidhidepro.com/v/q54rfw4nahsb"
             }
           }
@@ -6011,12 +7586,19 @@
       ],
       "temporadas": {
         "1": {
+          "4": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/91jst48kwo54",
+              "voesx": "https://voe.sx/e/ebp80ttj20e7",
+              "vidhide": "https://vidhidepro.com/v/d3q1mrx1le3n"
+            }
+          },
           "2": {
             "español latino": {
               "streamwish": "https://streamwish.to/e/9pjnf1qdc5qi",
               "vimeos": "https://vimeos.net/embed-jyyvg4odrefm.html",
               "vidara": "https://vidara.to/e/Td2gF8LFomBle",
-              "voesx": "https://voe.sx/e/ts7rsrm13qtc",
+              "voesx": "https://voe.sx/e/goqswieetav4",
               "vidhide": "https://vidhidepro.com/v/kytbw43a3ya8"
             }
           },
@@ -6025,8 +7607,16 @@
               "streamwish": "https://streamwish.to/e/oh1z32wd0g4d",
               "vimeos": "https://vimeos.net/embed-8ns4mdn7fn2q.html",
               "vidara": "https://vidara.to/e/kyFpINiGJFuFr",
-              "voesx": "https://voe.sx/e/a8ukfynhljcp",
+              "voesx": "https://voe.sx/e/d5x5s3nrmwd3",
               "vidhide": "https://vidhidepro.com/v/k9okfskl4azr"
+            }
+          },
+          "3": {
+            "español latino": {
+              "streamwish": "https://streamwish.to/e/ionsx7yr1t07",
+              "vidara": "https://vidara.to/e/YliN9OiWtjNux",
+              "voesx": "https://voe.sx/e/nbmzyzvquucl",
+              "vidhide": "https://vidhidepro.com/v/wphcy1t2ackm"
             }
           }
         }
@@ -114481,6 +116071,7 @@
           },
           "15": {
             "español latino": {
+              "vimeos_1": "https://vimeos.net/embed-qqljsq2qsums.html",
               "vimeos": "https://vimeos.net/embed-hyxgh7ipuhz0.html"
             }
           },
@@ -114504,6 +116095,11 @@
             "español latino": {
               "vimeos": "https://vimeos.net/embed-zotufgn0v3jp.html",
               "voesx": "https://voe.sx/e/wycaf4iryrrr"
+            }
+          },
+          "16": {
+            "español latino": {
+              "vimeos": "https://vimeos.net/embed-hyxgh7ipuhz0.html"
             }
           }
         },
@@ -151010,1482 +152606,6 @@
           "3": {
             "español latino": {
               "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcHd4QXl6K05uWGc3bmdXSnVhTldkRT0="
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "s_2660",
-      "tmdb_id": 2660,
-      "nombre": "Código: KND",
-      "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
-      "categorias": [
-        "accion",
-        "serie",
-        "animacion",
-        "familia",
-        "comedia",
-        "ficcion"
-      ],
-      "temporadas": {
-        "4": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/gtqmff8fq76s",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJocTRxZm1vY3YrVDJJenZmSlRrUnFqbDAreHlNZmpjYWRlQ2pKTW1IZ3drYw=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/nmhq51b6zfgp",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoam1yMnIxUzdOQUlqeEJVK2xUaGszSUl6QlJOcG1VU1VVNy9ZNkw5MU1lTA=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/uw4oi4zs14oc",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobXVIc3h2SjZ2Y0thYVdWU1p5Qi9vZEFBZ2NHaDNiUzlkd2JOSmxMMTl4aA=="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/xlxnx8oqer0r",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodTlLNjZENHByMWhDSk9WMXVDUmJMejVmUmVsTXl1UnRqZ1hwbXU3TE14WQ=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/lafu4zl9p443",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcVVtck1DUkdVb2haUm1yUHIxTW9TOD0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tuxpx5m6wdmi",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoc3FhVnUvWittUUJLeWxEMSt3OVU0dytLVlNmNmpUKy9adStwbnZZYzVOZg=="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/c3l37waom1cb",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoc2YvTHQ2cmorVG9MZUhZVWdKc2ovWnNzQXI3bjAzWENOUUhtRGp0K2d3Uw=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/3xtq42yhzuci",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3L3BiODNSdUlSRStGSjI0TitVNmJ2VT0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/bvfeszxeaitf",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoa2Jid0IwQnBFRGdSbTMzQTlqVzQzTVBXSW1IazlINmxTcWZtTE9seEw0RQ=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/o5mzl4ki72m0",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaVpXSGVod1N3MTZ3S2crZnR3L1Z5ST0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/efc1xm3sj45t",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaldtOHlPSlJrQWtydUpVUUh6ekZ5OD0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/7uydmwumw7bv",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NHZ2djFuQjhjTWc4dzlrVHVqc1pCaz0="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/u2xgy7vx2igx",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbm9NdEVnVUtISklHWlJIc0d2eWlDRT0="
-            }
-          }
-        },
-        "2": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/7fx4dwa9zfov",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodmFkbDRLNytTelZ6K3h2dGM3TnIyWFhieTVkYTBjVjMrM1U1VE9NNlZPcA=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/vzxbj06ey1od",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqb1lObnQ1NnJDM0dPTWhWRk1YRW9NYz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/dr8nksoxqdn5",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3eWY0dUp4WG5LL0l4d1B6QXhYVkNjZz0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/m14vntcamulq",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGUUN2WGpnRUgvVk5rL3BxS2kvWlAxOFhJZVBINVNhQlhEdHd6czlSQkhNaA=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8qmekmhsi3m3",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZ01sVlJjaGxlL3NFUTlZemhNb3ZoaEdYK3lzMlFPOGdaNDBQNTJoLzZjeg=="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/3jk8scjp6d7v",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3K1JCMElnL0dIb0JISFdsMkE4eURkbz0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/l4mdn67g3udx",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZlRya0hMVk5VTWk4alFTcFlaUG05ektsYlV3eGQ4SmRlSENoN1BuUGRlYw=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tbgpwa28m6mr",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcGs3eW1LSnJubHRFTGhVQUlCUmVJOD0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/jurzs22xvqzh",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbnVKbG5RUzJmd2dXSUlnYWVKMWlpRT0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/fnswnebxcp6a",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcm5XdWo5TnFZYThPUTdnanY4MS94Zz0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/kmkzrszrukw3",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJocm96Tkw3cDBNRExaMDEzTFdGakVuNlQzYzBkMTd1YlFxdGY3WVM0RWNoZQ=="
-            }
-          },
-          "13": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/kx0y31rykx52",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbWhhWTBaUjZEanFFcDlEUzNvYitIND0="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/69edj6yqtu2p",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaTFOdTRjN1BudnJCTTdnQXdRVjVlMHNHNHJ3TnRUOEN6Y3QyY3FtdzNrUw=="
-            }
-          }
-        },
-        "1": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/hetemt95cigg",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqb2FEai9lMUlaNFIvYytwSDBmaDVrQT0="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/cryhgl8inbhh",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZVB3QmYyU1Q0RFNmYlNnQzJkYmFqRE0zdzh6aVl0aTg0M2tHL1JjZVdKOA=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/ka71fxk3n9zf",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N3dBVnhzamEvcXlza1pYRHdidXd5MD0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/6gxfl1sb0w2o",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWDNYNVRqUWwvZE8rNnpKOTVUYjdtMTNmRmFCaDhJbnI4TFpSazZnbXhxUA=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/k466kfu7tt9g",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NGJBQTRKeTZkazVCZDViRGZqbmxvWT0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/wys2vxf5bq89",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJob0dnY1QwVVdiR2lEQ0xRRkRBZUI0elhyVHhuQitjL2FhTHJHTnFwTldaZw=="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/i8s3wedy4zz7",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGY2ZuTk1Tc0VkZFczT0xIcklmaU9mZTFFM29GUFJsKy9FT2tXOHJyaXdYTA=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/116otuaktkew",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MjB1WUJtaEJLMzgrOGgyV3RJZEU2cz0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/kfs06m2q24ar",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3M0IyZ1gwL0ZWZnFLUGJyVUVwRUdRbz0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/0sdnuprdr0ri",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NktlZGZZVjViWXdNQk1zd2dnZmRPVT0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/c8whlebl7p7y",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N09aY1c2bnJDWC92Qit1N1E3ejNPUT0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/7x8i0g5mw63q",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZmhqdEUwQ1VtbStNQW9lRzZZSjZOcGpFUnc1dXFhMnh3MGdiMFlhWTg0Uw=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/yfz9jwya1859",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWjl4SzJQai9oV2hicnBwVmoyK0ZRTUU3ZGhxMm1qTlNsY0hyU2ZMUVF3cw=="
-            }
-          }
-        },
-        "3": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/fbtqzoi0fblv",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdmRVTkM2TC9qK1ZzbWJRR200eWdGaz0="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/v2umzio2mdtz",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N3JrMHMwSjJmWlEzaU0zQVZCbzZzZz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/r62y16h2yc7m",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobGlDc05qSDFHWlY0aEc4dkMvNHpMUXlSSFpvSjhWWkNTa0dOSFM4aVdlZg=="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/7wdrb4bydzi9",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJob2Q3RXllSnB0LzBpQU9wYmI2MUpWWkhKVGlhVXFCYUNudUtyOFdCWmd3Ng=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8medw8wy4ouh",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGVGdRN0pIL2k3MEQrMTM5K0M0Z0FhYmFiOGFSdVpEYmVHRkM2R0ZXYVlsZA=="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/eqj5uipwtfgc",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoamx3L2laV2JMZjFwM0FRTjZZakQrdENGNmVrOGhIUW1EQnlTTWcvakZUUA=="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/qqfkz82znjvu",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodGM3N1hjcEJZQUZoZk9uTnZJSUs5dklpU0hiUTc1ZzVCVmV3OVZZemExRg=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/rdtbmatn9tmg",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodmpJVHI5eHJNOFo5UjZCWVRvVmRhYUpMc1lXc3h3UUZvNGpwSzZtMHBHNQ=="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/4orbhbzp2aka",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZlF6N3pZYWlEU1BsQXU4Y3ozYnl6V1JBZnN3WEZtRHNXc0hYcUhkemMxTA=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/oqvh013570k6",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqZ1BZcDBHckd1dWMrK3FuTDBxUi9oUT0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/15po8r7pwid3",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaFNBN1VxbFJYNkVQanN1NVVMckYzSXZCam1MWnNUNmJYUFMxTzZlMnZiUQ=="
-            }
-          },
-          "13": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tsfzra32xx81",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGU0tNVmwvQWFTK3IyeXVZeml3VkNrNGhOOUtiMWJLMWg2cFhqV2dmZkdiSg=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/ojygla09sytk",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJob2NqbjJOUlcwMTAwQnV4UjRYWEJMdkdSSFk3czRNYzZoOFZGcVFLbDJscw=="
-            }
-          }
-        },
-        "5": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/94rteetvtori",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGU3FjNGJrTUxmMkxPRGtkb3Y2M3h3WWl1a0g1VWk4V0xNc29zY1dMelVRcQ=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/j4z3rxrcu6c3",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodDQyTmFzNC9DRlMwcVlPZUd3OCtRNU45S3pnbVMxaXVYRDZpL1UvSTNRbw=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/t9kicwqpzqdy",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZWYrSVVhNElGV1NaVjNJbEt0eFF2NjNsdDIvUVZNcm1CdjBSSm0rcnRhVA=="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/1jhufm8qswd0",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3eFJBWHBGQzR1cm94WFp4MkxRWVZzVT0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/95j8mrgl2pbx",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqclZuaVNUcXQ0WTFRbjBEU1NrZFQvTT0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/oidhbzuzzse8",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaWI3ZXcxT2J3ZElUNmZseVpndTFBTXJLZTVWMkVWK0piL1FDTjJpVTdKTw=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tlj6uk6xvvz7",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqakZILzVocHpuTmovUEppbXpaWW9sOD0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/isqpuxgbvwpp",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoci9mcTBZa085cTJBbVZzNUpUdjZ2Y1FxQnhmRFpwKzZrY1p5bkkxVXlVYw=="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/r8wfmuprcct0",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoakI4L0ZrcDI5ZmdFN0R1eXlYd3h6YjlNM0RpempvcnVwRko4Vi9IMEYwVg=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/fih885mweadh",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaGdvTUNWVVkrOHMxR2MwSjVRKzlidz0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/yotw09sq1bsn",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N0svdmh5NnR3cklBUmFDTERCWW1aOD0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/gydt4t2xnuag",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWlY1NmxnbkFTMjhuYVRDZFNWK3lhRWpnemk0TDBmN3V1VUMzUjEreVpwQg=="
-            }
-          },
-          "14": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/wegi9y0rywg1",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaGZwUGtLVVBUNSt0Q3JOd3JUZTNKazU0WHloWkJhUWxXRlgrZER5U1RmaQ=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/wc7sv32nhm5y",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N1plVDJoY0ZVb1ZGcHFVWkwwYk5Paz0="
-            }
-          }
-        },
-        "6": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/6rorvugt51ka",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGYjBHVU1lNVdIOGVOUXBIcWFDaFZOTnE4bmdYM1lJNXlVb2xjMjM5cWxsaA=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/6vjyvdkk2g0d",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3L0N3bWQxTzV4T1RVcXROTlo3N0JZdz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/yawoatcddot1",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWUU4bDk3anBJMFlIQ3VpTzcxNVRDbE1EYWNHWjNYbGZoRXNmM1NsbnNNTg=="
-            }
-          },
-          "9": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/mne7uccp69le",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodmp0OW1WRytMYVdvZE9RRjR0OWlacFRiM0poMXB6UFlQd2tqcWVuK0ZBSw=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/bu185imxyosl",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZ1M2Zi9VeTlMMWNJVytnbnJiT2xsNiswdWF1VkIwSkdyMCtkMDZCMGF2Uw=="
-            }
-          },
-          "11": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/zjf1xm4gb9bl",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaTRpdVpYS1pCR1ZjekdXYk1DWXBMbz0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/sd3mhgn5i9br",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobFlpZlpkSnJUcWV2RExYWWlZVFk3d0FaR3BKZnhoSjBzSjJUU2NZL2RQOA=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/h53gozr0ulez",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGVTM5dmpHTFZEV2tVSEpvQmZYTkpBQTRzcGVVUi9Rb2tadk5jamVaY1IwdQ=="
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/s1nyzhm0ylnj",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3K0hpMXcwUlBkVjdLT0hDYmlWdm9rND0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/dq5t0u6rcvg3",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdjJpZXpxWW56NXQvcDdFSHM2Nk4rZz0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8rkvfgnew8ht",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodE5tOG1YMGowSTliMjQvTU5yUmRocXlZQkhSeHM4VXhMTnMrOXp3c01jTA=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/9gzqtno4y121",
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N2JnU20xYnRXM2ROcU9FV1paTzM1az0="
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "s_4266",
-      "tmdb_id": 4266,
-      "nombre": "Cinco en familia",
-      "poster": "https://image.tmdb.org/t/p/w500/5LZgFeMynMeeKX8Bn9s1RWe9n9S.jpg",
-      "categorias": [
-        "serie",
-        "drama"
-      ],
-      "temporadas": {
-        "2": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoa3VhZWZEcldhSjc0SnhIZWRKNjE3Mm1mVk55cmdGSTVlNmR4M1UyOE5Nbw=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbFJLa1BuaklCRUp1a21VSk8rRmhEWT0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGY2ZtUjRRb0EzekducHBtbjlZQTJxclRJKzFIREJUVlJoTTBxYXhrRmJJaw=="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3M1lLcE9JMGtrQzRjWVEybjZlRHdxWT0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaGNwaUJtQVhsbXV4UmpLVHFHeVFtbTR3TDQ1S1RQdTE0VTNXTFIrSzY1YQ=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3OTZ4VkRRWFdCa0NiVTcvUXZvazY1cz0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbTMzZWkvbkFKakdHWEdESkIrUGRubz0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N1FYMGJHcStjTlAxSzgwU1NCYjhEOD0="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3d3pWazF0S09VVVlRWWI0Vm9SUGxLdz0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbGFzRlhRQ0ZOeGFsZFN6SlVaMitCQT0="
-            }
-          },
-          "21": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodk1rRzdtNFFnU3FmSTgyYndiZWw5aWVCVzE0ZjNiRC9LS29PQStYYy9NNA=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3elgrczBWbk41ZWVwOGFWTzRnQk5WVT0="
-            }
-          },
-          "20": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZzE1UGtZWHRpWnJTOThjUnU4WkROeWdZQmZCVG9VRlN2RFV5Z1pnTEREZg=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqazNVRDZsMFltSUtSNUZWaUsxMzNFVT0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaGlOYlU2cENVQlFNMnA1S1lnTXUxOD0="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaytHS1V1dldIcWdNYitMaHBxcXhFOD0="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaWhMZkt1cDBjeFJDYzNQdFE1bGt2RT0="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaHpmR0lrMjF1NEJWMGJvOUFDeTdoWT0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobXhiWjBxRGFGQnYyV0xMT3p5bXlHTHdsam5JMTNhZndKVHpLazZKNWhRMA=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaUJNbGhxTnlMQXBIbHVxRmQ4UUJGcnJUSytnL2J1MUE2M2xGaGlzZzdCaA=="
-            }
-          },
-          "22": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdmRIT2k3SzgwSWRrbTBneHNQbGFzOD0="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZzBud3p0ZjVqOTRmZWk5a05OT1B2VFFyRDQ5NU5FdUN6akRXMC9wZWYwVA=="
-            }
-          }
-        },
-        "1": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqb3h4UlhrUVNuY2N3aEExcG55YlBQbz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGV3J6SmEyVitYMEMybDdnazE3MWtrVnBIOTRZTnFWamRnNE5EYk11SXZ3Kw=="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodlVjV0RXTDdUOGdqMEx2UU5pRVpxaVhQYTdGaFZUQzg0VFJORHV5b1Rmbw=="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3M0UwYXNhNWdwdDU3aHJpT3lmaWRTRT0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGUjFwV1lNdGhMOG1xRUtrc3E2bzFhMlZSMWwwT3FZVjhrbDBOUWJlMm5XdA=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MGVHS2NPTnozcWYvV29kOVlGQWRqOD0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3ejNHNENDRzhJdHpuS2FSY1ZYNE0xdz0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqckdVcGYzTTRVVnp0VmZtRGNaTUVMRT0="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqblF3VjRuWTF3ZDBCcGp4WWJDZmNvZz0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqakF3Uy8rTFRubkFEZHFIZTlYN2hpUT0="
-            }
-          },
-          "21": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N1ZYSHQxN2dPczNOMUNCTUNtVXR0dz0="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaTVaS201NEx1MGVsc3dBajVETWNTTnRyZDFnNnpBQjdTcFp4RnVTK1hQUQ=="
-            }
-          },
-          "20": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaCsrYUcvampUdzdYbVBRQWdDL1QzWT0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3enBPSkRzdHF1SjBLWE9kUGdEb2JUaz0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N1NrdjZoUWRtb0paaVNSYktkRTI3RT0="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoc2IrQVNJNlZVK3E2K0hVS0NURTd0WXJnckw3RFlLUVVuREFHd0lqWlVtag=="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZmVzTG4rVDl3Z0l3MDVQQklyMkY5QXh6V1c3K3E1SDNRcU1LbTlEekZodw=="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbkJlT3VNYU93Z3c0VGM5a0oreDJmZz0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N2NVcDAzWTMzY2REbWU1UVdZczhhWT0="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3Lyt3cDRQd2ZXMjRwNEhHelYzK05GQT0="
-            }
-          },
-          "22": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGYittUFplS1NmRzFXWXZCQ1FEQVE2MFFSbXNuWEVXU0hmMThTc0FjK3pVLw=="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGYmJLVkQ3SklnN2laczUxRnhpSEJGRllzS3V4dE85YWdnbXpzMHJjYlFLUQ=="
-            }
-          }
-        },
-        "3": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqb1dLRE0va2ZnNjhYRmZDZFJXR09iVT0="
-            }
-          },
-          "23": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGVXBhdm41Q2NscjJ3eXk1VmVMc0Y0T2JJYWpGUHZCa3FHVWdIUlgrVDVVeQ=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3N2g4OUIwbnBQcGNPaUxQNUV6ZWwzVT0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaEw3amVMOXBwdEswdzV2N2tnNlIrTT0="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdGdNUy9nTzJBR243MnFSbzJzY1Q2bz0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbGx5dUhXa0U0dndNWHB0Z2R2RTAxYz0="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZEF4Yi9vdUxZdXlPV2xQWUZuRVlHeVQ3OWFlbm9KTUxLcTFReGhGZW43Tw=="
-            }
-          },
-          "25": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZmpXV0I2R0NtQXBicjNVczIyL3lVRkc5bk5HTzMzY0RVVEJIb3luVk9UaQ=="
-            }
-          },
-          "10": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdGhaQW8wZlE2YzRyQTZtWWJ5NjZYYz0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbUZlRmx1cGxiNmgzcHU0WTdzOG1WST0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZGxQUnNFMVVPMmJUSTNVdHRVSHNuWEhRQWlGYXRDZmhKTnZhbndwbktxSg=="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZGpYSXVoQkVMc1FEQWszOSsyOTBxWEhGNGJ4TGNlTTF5aldYNTNXUmVLag=="
-            }
-          },
-          "21": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdVd1REVueVhHNW9vTEZoU080OXlSUT0="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWVZmZitlMU1RZ1pjcmZ2U3kycFlvOVBXdmlwT0FvUGxIZDdpWU0wa1JUMA=="
-            }
-          },
-          "20": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZnNOdm9sVEpRMEtsVHpNdEE4ZWRtNXJqaVZyY0FBN3RZbE1sbFdVZ252Mg=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGUm5iWWxOdEpSQXNUSm1DNUN6K0R6UlBFSHRVeGNaUWQ2dU4raVJSRG5PVw=="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcW0yMVRqTG5XNG1jOHJrd0VvMVpObz0="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWS9DcENzZk1pSkNsa0xxWXQ2aW53SU1sZHVsdUlTYTNyL3RPQ2pEUThTdA=="
-            }
-          },
-          "24": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbFBmWVVpNUE5RGlaZXVKUXZ0ZXI2QT0="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MncvZzg1NUhoeGN2L3ZnSXl2cWFIRT0="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqalFCTURDRWExSWF2bjhHVnVwVkt2QT0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3M1RaNngvTklhQkw0N3h0ZkRETlhoaz0="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGZmwyaUhMMjgzWENwR0NrMnFQVitqWjlVcHFENUJ4dUVFdGY2L1JzcG9QaQ=="
-            }
-          },
-          "22": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MUsxNEgzdFpVTkZMeGJRSCtvZ2NlWT0="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=ZUE3QkZLTWYydlF0cGM5Yk9iR2RGWnBWTFRtOGluWnBpN3FuWjBJdkdzU1l6UG1ZWE1IaGRheWFqY1dUZklBTA=="
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "s_32118",
-      "tmdb_id": 32118,
-      "nombre": "Generator Rex",
-      "poster": "https://image.tmdb.org/t/p/w500/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
-      "categorias": [
-        "serie",
-        "accion",
-        "ficcion",
-        "animacion"
-      ],
-      "temporadas": {
-        "2": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3ejNRQ0d4bjV1T3NwczVXbE1OQmU1Yz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdEM1ZzU2MGlkeldmdTlCbnhQV3lDYz0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoajdMRzBreDNCZGlZRFZHWkViUUNWV3JQblo4L0s4US9zenhBV29tRkc0Mg=="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MFNOVUgxbG5wM3RwdExhaFgvZzMvdz0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZ3duWGV2RE5WYm0zZ0dFaDZscWtPWXk2bVppQUhaQXJORzNGRGpwNDZUZA=="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaGlIOGY2L2N2QVFFczlnaCtNTVBpc1lFUXVkYUdJWk5McFJtUm5JWGpLLw=="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqa0x6S0gzOHdabnYrYnBYc2dxQUFnMD0="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3K0Jac2VLRFI0aWdwcjg3cnZpY25xUT0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbzFJS3Ira1VDZGg3RmMzaVNsQVVTMD0="
-            }
-          },
-          "0": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZ0o2K1RVOXRMWnFhd3J2Sm9jWW5oa09WMW9VL0R6YXJMMkdSWklwYko1bw=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoandMVUI4dFhUb28rZmN0M1loa0hmZlFWeUhlWXRBbE1aYVlFUlVNczRyTw=="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqc0ZiTzZuYnZkK05YVTFhWWQ1RFgyMD0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdVZVdVFqQURHM1ptb3MwUlFsb2ZIcz0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbTVkTXdYMUpXdXBnRjlab3A2MHc4TT0="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqakJCV0ZCVW1yYklFYkJ1c1FuTEkzZz0="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NTFYSnRBY3ZhV1Y2SGNBNFpaaXdGRT0="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqZ3gyYURLbk5mVkVrUlluM3hwZFBLMD0="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MS9MWkRrU29mMkQ4dm51RGVSaVNORT0="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJocVJGOGpsMTkwZ3FhNHltTmJhMjlGaGdITlJyZVpycVpNMU1QZW9COFJYNw=="
-            }
-          }
-        },
-        "1": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaXg3MTJDMFYrRXo5NnZKeUJ4TjNZaz0="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3K0hJRUZJaHRJS1AvVnRGT3Naa1pKUT0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqdCtLclZxcGJhc3AwalRaRWl5SjdSZz0="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbVVKMmdoa2JteGgvMzBsclk4KzY3bz0="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcXVjT2Q4SEsyZEdadmpkcGhwSVZEaz0="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJocFlibUJrM09oa2c1QThYQkxLVTRvb045WGdpek5BSG5kOU11RGNzUC9QSw=="
-            }
-          },
-          "10": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqZ3kxeldJRXZ1bXlvQjhNSUZsZFltRT0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqZ2tJREtLeUlGcG5DbVI1UFEvLzZBRT0="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoczNlRVpiNjhGZzBhTmhKY080aStRUzVLclRYNWJXU1oxWGE1LzBhM01BSg=="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqc2RKVWVmVS9tZnJWcEVmVTEvRHN4Zz0="
-            }
-          },
-          "21": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaGJicEEwbzRxNmlZQjhUcGxlaGJEUT0="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodFQ4Ymo5RVN2OEZjVXJtRnJLbENMMExlTkVWSThEL3MrUFhzRDIyRm0yaA=="
-            }
-          },
-          "20": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoa2E3S1lEN2lVK05tNHJSVEx5aEpsdU5aOTIzZCtONFV1dyt3Zys0NzJqYw=="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NzN6YnFJczVhekVPbHBXSHRFTXp6UT0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbzB1ZExKMVdha3hteTdxam9VaFJKVT0="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqZzlDK1JZdFhqM0R3V1ZnYjJwdXc2ST0="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcDFoOVBpcjZISHBoWXV4eEFTS255MD0="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodGp3b2lmMDRxcWNRY2IwVm9NWE8zcVRFOE9neDA2d2tYVVo3MnIreFpnZw=="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJob05KL0dEZzU3MWluZldxSUFpdFdPT25uRGFIS3BqNFMzK1JydElSM29OcA=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3NEY5dGpySEx0R2hqZDdLLzlSKy9nND0="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqcGpMNVd6Z0RxOVB3dUJBdVlpNS9ERT0="
-            }
-          }
-        },
-        "3": {
-          "4": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobnV4OS9KMEhqTno4S0VaeDF0TDFlYWpuVktQZURFZjE5Z3FvNWNIK2VSag=="
-            }
-          },
-          "2": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3eHJVUnZRMis1b29XL1ZLYnZaa0VDdz0="
-            }
-          },
-          "9": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodUN5S2ZxZnorQXpjMlJ0Q1dzTE9pOUN3UkxIaFdIakFudUk3OGJtTDRPeA=="
-            }
-          },
-          "19": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoZ1MrVGZjbWR0RnJkQlY2MFNsWE8vd21NQ3Rob0JUUGhsN3Qyd1ZHWU02Wg=="
-            }
-          },
-          "6": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbHZsOXI0NUw5NTN3VVg3R1Y5czZXST0="
-            }
-          },
-          "5": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3MXlTSC80b2doVmlKUnZiM3lVYmRCQT0="
-            }
-          },
-          "10": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqa0kwRUhVR0JBbUZjV29FTjRuOXVVST0="
-            }
-          },
-          "11": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqc01ibEtnY0F1KzZTdWd6YkFpZVhtMD0="
-            }
-          },
-          "17": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqaEE2bjFBVUJZZWw5N3d5RjJ4WVUxND0="
-            }
-          },
-          "7": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJobFlTeHA2d1hVR2RuN0QrdW95MXVIelNjYVJ2TUYxWnk2Z25lT1FQczNtSw=="
-            }
-          },
-          "8": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbmtOTlYwNTdUM2JqQUkzTndRcE5zQT0="
-            }
-          },
-          "14": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3M0hudUt4S2dWSDBUU3d4NjhRdkR1MD0="
-            }
-          },
-          "12": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=U0NEV21LZzY1YkU3TGd4S0hJcHlqbVZxcjJTNmNzSWdqNmFCZWVjd3dTQT0="
-            }
-          },
-          "1": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoc1lBRU40S0pMRFZZaGYzdDlxMG5DUXZwaStmZ0ZMQmp5YVlSSzJ0dEswMQ=="
-            }
-          },
-          "15": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaWFUN3NQb2lGOGNDdXNGUlYrekpycXBKMUpBUE13SWFBSm5aejlCdnFjSg=="
-            }
-          },
-          "18": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJoaWVQR3IzeW1BeDRZa3dObnUyZFdJZVRJNXRjVmhISjN1em9WaG9IVDVzVA=="
-            }
-          },
-          "13": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJodUpPbDlCS3dHazlvS3c1SENySXJWSnJLS0s3RWFWU1BCcVdMN2tpQWRrdg=="
-            }
-          },
-          "3": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=WmhVN1VBWitKUnI5NVFOM1JqQ0M3eEZiWjBVLzJ1dFdNKzkyZ21tMUhkTT0="
-            }
-          },
-          "16": {
-            "español latino": {
-              "pelisplus": "https://www.pelisplus.lat/player/auto.php?h=dkpYWjd6SXU4N1RwVlBsZ2szdnJocFU4UVpWK3lzNlpCK1hya2RzUTdiSkttRllDUmcrRU5WMnJzdjEyS0QzRA=="
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "s_194807",
-      "tmdb_id": 194807,
-      "nombre": "Porno y helado",
-      "poster": "https://image.tmdb.org/t/p/w500/4BOfJlIY99rCrDFI2nR0ID6Isu8.jpg",
-      "categorias": [
-        "serie",
-        "comedia"
-      ],
-      "temporadas": {
-        "2": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/6i3pkwcdm35b"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/luapkjyhqrab",
-              "vidhide": "https://vidhidepro.com/v/w57pq4l7e1xn"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/vgtzo483eyo5",
-              "vidhide": "https://vidhidepro.com/v/9qn1ldb4atiz"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/6h4qbmb09n82"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tavn1ypc27re",
-              "vidhide": "https://vidhidepro.com/v/7vzn0vxm74la"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/sxh3jgczlnux",
-              "vidhide": "https://vidhidepro.com/v/5t1iah09bt2v"
-            }
-          }
-        },
-        "1": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/p7yrl49esf4i",
-              "vidhide": "https://vidhidepro.com/v/l7j54ok0teln"
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/77ar6gp8c451",
-              "vidhide": "https://vidhidepro.com/v/msd957mh5zz4"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/laozl5nhsz1w",
-              "voesx": "https://voe.sx/e/zs9aqjeooh3v",
-              "vidhide": "https://vidhidepro.com/v/gzkt7nmc53m9"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8xwlfriuches",
-              "voesx": "https://voe.sx/e/eqfczh0ahemo",
-              "vidhide": "https://vidhidepro.com/v/ox5venpzbg3w"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/krpjzw5gk7ql"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/jpe6hz2bwm5j",
-              "vidhide": "https://vidhidepro.com/v/jgq6rasei5gx"
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/7c06wdftt5pm",
-              "voesx": "https://voe.sx/e/yvoccmnlzxtz"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/hax7jyyvlveq",
-              "voesx": "https://voe.sx/e/jlvl2wnkoytl",
-              "vidhide": "https://vidhidepro.com/v/9q8jr4i1pc1w"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "s_321470",
-      "tmdb_id": 321470,
-      "nombre": "Bridgerton: The Official Podcast",
-      "poster": "https://image.tmdb.org/t/p/w500/p7nP2pPv2un0CYnGaVmcXuuQNlc.jpg",
-      "categorias": [
-        "serie"
-      ],
-      "temporadas": {
-        "4": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8bs0ou4ybc60",
-              "voesx": "https://voe.sx/e/7kj4lwvicg42",
-              "vidhide": "https://vidhidepro.com/v/vu1ybdgyssq3"
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/luowb167a409",
-              "voesx": "https://voe.sx/e/vc43dami8urr",
-              "vidhide": "https://vidhidepro.com/v/ko0croq4cv6z"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/n35zkrut00ph",
-              "voesx": "https://voe.sx/e/ywjlukogqawa",
-              "vidhide": "https://vidhidepro.com/v/kg5vqzbgaoy8"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/fyeh9xo7j9vq",
-              "voesx": "https://voe.sx/e/retaowvyl1is",
-              "vidhide": "https://vidhidepro.com/v/mfy8ey5w0hjk"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/dbcmsnoegwme",
-              "voesx": "https://voe.sx/e/k5inrz6epzsb",
-              "vidhide": "https://vidhidepro.com/v/h62pbt1zqhp5"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/tunid95pio3m",
-              "vidhide": "https://vidhidepro.com/v/5gc1yrr1j27s"
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/2sd8avzc5uul",
-              "voesx": "https://voe.sx/e/jnp54l7r7dle",
-              "vidhide": "https://vidhidepro.com/v/cvngkxw1qoqf"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/9xp6kxcb67st",
-              "voesx": "https://voe.sx/e/9k4xgflhd0xt",
-              "vidhide": "https://vidhidepro.com/v/zscijyh47cku"
-            }
-          }
-        },
-        "2": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/na1rji31o00d"
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/dxbjd54flt3o"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/rboebpexvfe9"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/qqucse5g9z8j"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/fqarh70oikys"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/yvh1jbaeuh9q"
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/auxdhpmgqfci"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/yzpuvfgrcxmk"
-            }
-          }
-        },
-        "1": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/0kwx170coonj"
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8fqkyn1tmpo0"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/vtovvbs1ysch"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/mhke1m4qcfa5"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/k5hlgaj0sxqv"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/auml9et7r3ga"
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/ber59n1onkgl"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/598npfrw81b2"
-            }
-          }
-        },
-        "3": {
-          "4": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/dt4csnpfijpa",
-              "vidhide": "https://vidhidepro.com/v/p6y9wba6427s"
-            }
-          },
-          "8": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/x0m7uxb3f5m0",
-              "vidhide": "https://vidhidepro.com/v/qof6xxa0kc7f"
-            }
-          },
-          "2": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/4sri39cgy12f",
-              "vidhide": "https://vidhidepro.com/v/au9htonlapn4"
-            }
-          },
-          "1": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/1pyin153z8nh",
-              "vidhide": "https://vidhidepro.com/v/pg2rp2rwmhfr"
-            }
-          },
-          "6": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/sph7wdvdypx0",
-              "vidhide": "https://vidhidepro.com/v/bwavjzzqwbm6"
-            }
-          },
-          "5": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/8pgjhh5aqgf0",
-              "vidhide": "https://vidhidepro.com/v/g2nalik0oxgf"
-            }
-          },
-          "7": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/jilqw3p9m64i",
-              "vidhide": "https://vidhidepro.com/v/wajvakxykukv"
-            }
-          },
-          "3": {
-            "español latino": {
-              "streamwish": "https://streamwish.to/e/w0b3d1lay46v",
-              "vidhide": "https://vidhidepro.com/v/e3w3xjpdxkml"
             }
           }
         }
