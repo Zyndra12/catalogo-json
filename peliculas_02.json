@@ -1,10 +1,772 @@
 {
   "type": "peliculas",
-  "total": 17946,
-  "version": 121,
+  "total": 17977,
+  "version": 122,
   "chunk": 2,
   "chunks_total": 2,
   "items": [
+    {
+      "id": "p_515001",
+      "tmdb_id": 515001,
+      "nombre": "Jojo Rabbit",
+      "poster": "https://image.tmdb.org/t/p/w500/5KRPe0XObWOVGVzDaGSAxG2w8bd.jpg",
+      "calidad": "4K",
+      "generos": [
+        "comedia",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/z1mkhs4g2q8h",
+          "fastream": "https://fastream.to/embed-bhqn29bxyxmo.html",
+          "voesx": "https://voe.sx/e/oo0a7vtpncxr"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-o00x2vg7jvfe.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/esk8akex84ug",
+          "voesx": "https://voe.sx/e/lzipogpyhzch"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/92ey67fve1nu",
+          "voesx": "https://voe.sx/e/bnlxbolpgctk"
+        }
+      }
+    },
+    {
+      "id": "p_49529",
+      "tmdb_id": 49529,
+      "nombre": "John Carter",
+      "poster": "https://image.tmdb.org/t/p/w500/lRvQP1wLqyPJEgBjjn35bInO7it.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/j89wuju78e7g",
+          "filelions": "https://filelions.to/v/cvdb4mniotn5",
+          "voesx": "https://voe.sx/e/sgdlczyogzus"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/m0vexz3rgtek",
+          "voesx": "https://voe.sx/e/3tbbq7bi7eoc"
+        }
+      }
+    },
+    {
+      "id": "p_491283",
+      "tmdb_id": 491283,
+      "nombre": "Judy",
+      "poster": "https://image.tmdb.org/t/p/w500/4lJprb9HDWMAPp6fUdqus1MxTpk.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "historia",
+        "musica"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-xp1iic8oe4of.html"
+        }
+      }
+    },
+    {
+      "id": "p_620725",
+      "tmdb_id": 620725,
+      "nombre": "Jexi",
+      "poster": "https://image.tmdb.org/t/p/w500/Ag2UqdvJMZxVlGJLoZhH1tdNKgu.jpg",
+      "calidad": "4K",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-v6f4kivltj0t.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-5sq3cv06kudy.html"
+        }
+      }
+    },
+    {
+      "id": "p_512200",
+      "tmdb_id": 512200,
+      "nombre": "Jumanji: Siguiente nivel",
+      "poster": "https://image.tmdb.org/t/p/w500/gvR0l5NQ62DJe0Ppxb2sroHlwaa.jpg",
+      "calidad": "4K",
+      "generos": [
+        "aventura",
+        "comedia",
+        "fantasia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/uf8sh1mt03zo",
+          "fastream": "https://fastream.to/embed-8zs8686v6r51.html",
+          "voesx": "https://voe.sx/e/hftsdbq4lxen"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-ler6gfsaaj2j.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/f92ug7m0325o",
+          "voesx": "https://voe.sx/e/uyna0zhv7d0n"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/qqtcmf222tml",
+          "voesx": "https://voe.sx/e/yq9ncevx32hu"
+        }
+      }
+    },
+    {
+      "id": "p_546554",
+      "tmdb_id": 546554,
+      "nombre": "Puñales por la espalda",
+      "poster": "https://image.tmdb.org/t/p/w500/7scJ3fVmwdSpGG87wvxH3kk0RPc.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/ta7bqg7gb7zi",
+          "voesx": "https://voe.sx/e/sny2dxwig42g"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/q57hty9fok0j"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/9evgb5vc4k9s"
+        }
+      }
+    },
+    {
+      "id": "p_510460",
+      "tmdb_id": 510460,
+      "nombre": "L'amour est une fête",
+      "poster": "https://image.tmdb.org/t/p/w500/uqtngiXqhpfnWDxuTq8ljOjvIve.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-t3hgjemldn0y.html"
+        }
+      }
+    },
+    {
+      "id": "p_100049",
+      "tmdb_id": 100049,
+      "nombre": "La gran mentira",
+      "poster": "https://image.tmdb.org/t/p/w500/yVwkjAYifh8Vh1mWzHR5XBkulen.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-u7f2px5bapjo.html"
+        }
+      }
+    },
+    {
+      "id": "p_534094",
+      "tmdb_id": 534094,
+      "nombre": "Las aventuras de Errol Flynn",
+      "poster": "https://image.tmdb.org/t/p/w500/8bz5PcLiKilt0BielDkwBTE5vDy.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "accion",
+        "aventura"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-y6siwyg4exgz.html"
+        }
+      }
+    },
+    {
+      "id": "p_1398264",
+      "tmdb_id": 1398264,
+      "nombre": "WHAM!: Last Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/jGHNA5tBTMpxussFi15ucCl1uIs.jpg",
+      "calidad": "HD",
+      "generos": [
+        "musica"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ku4d6bexf2rd.html"
+        }
+      }
+    },
+    {
+      "id": "p_504585",
+      "tmdb_id": 504585,
+      "nombre": "Little Joe",
+      "poster": "https://image.tmdb.org/t/p/w500/q4VMyavCoXxN9U8AONE2YryQDVz.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "ficcion"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ixft4cgb51tv.html"
+        }
+      }
+    },
+    {
+      "id": "p_551332",
+      "tmdb_id": 551332,
+      "nombre": "Los dos Papas",
+      "poster": "https://image.tmdb.org/t/p/w500/1KrH8cM2KudyhjJK8NtTgf2lMIP.jpg",
+      "calidad": "4K",
+      "generos": [
+        "drama",
+        "historia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-bcx9q7t3r6si.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-9jclpz9kadon.html"
+        }
+      }
+    },
+    {
+      "id": "p_477508",
+      "tmdb_id": 477508,
+      "nombre": "Lucky Day",
+      "poster": "https://image.tmdb.org/t/p/w500/y1Iux6HUOjoOBrqDyg3RZYe0pGh.jpg",
+      "calidad": "HD",
+      "generos": [
+        "accion",
+        "crimen",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-bvcv4aswhiep.html"
+        }
+      }
+    },
+    {
+      "id": "p_340104",
+      "tmdb_id": 340104,
+      "nombre": "Lucy in the sky",
+      "poster": "https://image.tmdb.org/t/p/w500/ofhOB6EGSBqzGHA0MStMx9zWnML.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "suspenso",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/heyrridjtrwg",
+          "fastream": "https://fastream.to/embed-g1oitvbd5p4v.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/ebov3egw2750"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/3reji9zzne3e"
+        }
+      }
+    },
+    {
+      "id": "p_565591",
+      "tmdb_id": 565591,
+      "nombre": "Memory: The Origins of Alien",
+      "poster": "https://image.tmdb.org/t/p/w500/bsLijGBQgJCLh5TpWNTubNzkYGu.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-3zpthsxmxg68.html"
+        }
+      }
+    },
+    {
+      "id": "p_504562",
+      "tmdb_id": 504562,
+      "nombre": "Huérfanos de Brooklyn",
+      "poster": "https://image.tmdb.org/t/p/w500/2X86f3KRbdStQXk0f8pZovSRpal.jpg",
+      "calidad": "4K",
+      "generos": [
+        "drama",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-nc3sbsgjmgov.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-7xy4py58qg14.html"
+        }
+      }
+    },
+    {
+      "id": "p_644435",
+      "tmdb_id": 644435,
+      "nombre": "My Adventures with Santa",
+      "poster": "https://image.tmdb.org/t/p/w500/xxQjDdnHmZJyBc6uRAgfXhH5GXv.jpg",
+      "calidad": "HD",
+      "generos": [
+        "familia",
+        "fantasia",
+        "aventura"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-7gshm2la4jna.html"
+        }
+      }
+    },
+    {
+      "id": "p_494491",
+      "tmdb_id": 494491,
+      "nombre": "Não se Aceitam Devoluções",
+      "poster": "https://image.tmdb.org/t/p/w500/2I7tRFLss54Kjyq9p0gPf74lXXo.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-csqvt0n1ua4u.html"
+        }
+      }
+    },
+    {
+      "id": "p_535292",
+      "tmdb_id": 535292,
+      "nombre": "Manhattan sin salida",
+      "poster": "https://image.tmdb.org/t/p/w500/L56pZmao0tTUD7sYQUa6MyO67g.jpg",
+      "calidad": "4K",
+      "generos": [
+        "crimen",
+        "accion",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/hdtub0gynsfk",
+          "fastream": "https://fastream.to/embed-u4kb83cn8f5h.html",
+          "voesx": "https://voe.sx/e/35i0khnhpyok"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-gxyozge0mz1u.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/hto41l0otrda",
+          "voesx": "https://voe.sx/e/6wpruxhl4w4o"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/1ookh8ivntmt",
+          "voesx": "https://voe.sx/e/izquo1lazdc7"
+        }
+      }
+    },
+    {
+      "id": "p_44658",
+      "tmdb_id": 44658,
+      "nombre": "Ojos negros",
+      "poster": "https://image.tmdb.org/t/p/w500/yXKHbhngEjfyog5fN6r3TDxGfgQ.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "drama",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-3w1clfvla1p7.html"
+        }
+      }
+    },
+    {
+      "id": "p_551641",
+      "tmdb_id": 551641,
+      "nombre": "Olimpia",
+      "poster": "https://image.tmdb.org/t/p/w500/my9vUV1un8XWyDkjgEpLwNS3iS6.jpg",
+      "calidad": "HD",
+      "generos": [
+        "animacion",
+        "suspenso",
+        "drama",
+        "historia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-khgcdssomu2p.html"
+        }
+      }
+    },
+    {
+      "id": "p_487083",
+      "tmdb_id": 487083,
+      "nombre": "Paradise Hills",
+      "poster": "https://image.tmdb.org/t/p/w500/lLBfA9eWzJEix9SHUqMYfZAPOLu.jpg",
+      "calidad": "HD",
+      "generos": [
+        "fantasia",
+        "ficcion",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-b2f4d0srknu6.html"
+        }
+      }
+    },
+    {
+      "id": "p_655989",
+      "tmdb_id": 655989,
+      "nombre": "Papá X Tres",
+      "poster": "https://image.tmdb.org/t/p/w500/mYj2mukO6d0ZI95aHlcq0LBqrCw.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-7fywj5kbpmmf.html"
+        }
+      }
+    },
+    {
+      "id": "p_574188",
+      "tmdb_id": 574188,
+      "nombre": "Peel",
+      "poster": "https://image.tmdb.org/t/p/w500/dCuBhVpJ1zbqK134X4EzYqYAOnq.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/x1xmjdqbrlmv"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/c5h2qv45qz6f"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/kdtpeaq966h7"
+        }
+      }
+    },
+    {
+      "id": "p_500915",
+      "tmdb_id": 500915,
+      "nombre": "Perros de presa",
+      "poster": "https://image.tmdb.org/t/p/w500/9h6eyN4if430eCtO441y9JOoNoL.jpg",
+      "calidad": "4K",
+      "generos": [
+        "terror"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-anhhqzc9tvwy.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-t3w7ks1lxy3a.html"
+        }
+      }
+    },
+    {
+      "id": "p_542602",
+      "tmdb_id": 542602,
+      "nombre": "Navidad entre las flores",
+      "poster": "https://image.tmdb.org/t/p/w500/QBwknZ5N2XOHlLHUWVw2cg03ZX.jpg",
+      "calidad": "HD",
+      "generos": [
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-mk3953lbe78b.html"
+        }
+      }
+    },
+    {
+      "id": "p_1040045",
+      "tmdb_id": 1040045,
+      "nombre": "Pooka",
+      "poster": "https://image.tmdb.org/t/p/w500/axH0SDgx4JPEul4XDxDXkEr9CEM.jpg",
+      "calidad": "HD",
+      "generos": [
+        "crimen",
+        "suspenso",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-0kl5nztvcwr2.html"
+        }
+      }
+    },
+    {
+      "id": "p_492002",
+      "tmdb_id": 492002,
+      "nombre": "El apagón",
+      "poster": "https://image.tmdb.org/t/p/w500/gChzmDDkHpQh8zHtmddAsDSJZsF.jpg",
+      "calidad": "4K",
+      "generos": [
+        "suspenso",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-v18dkuntsvbj.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-aeptol975u47.html"
+        }
+      }
+    },
+    {
+      "id": "p_654580",
+      "tmdb_id": 654580,
+      "nombre": "A Family Reunion Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/dQBdhl5ogydQVjoWIqagC6jJPzi.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "familia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-cp5kvivey9if.html"
+        }
+      }
+    },
+    {
+      "id": "p_649802",
+      "tmdb_id": 649802,
+      "nombre": "Ronny Chieng: Asian Comedian Destroys America!",
+      "poster": "https://image.tmdb.org/t/p/w500/yZZdeUJ0JI89aZTbHb92bf1JGgK.jpg",
+      "calidad": "HD",
+      "generos": [
+        "comedia"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-yynt7f55y1b1.html"
+        }
+      }
+    },
+    {
+      "id": "p_653904",
+      "tmdb_id": 653904,
+      "nombre": "Spirit Riding Free: Spirit of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/1DXtxVD75Uv9fL2t8xqcZblmu2m.jpg",
+      "calidad": "HD",
+      "generos": [
+        "animacion",
+        "familia",
+        "aventura"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ni1qublb1aqf.html"
+        }
+      }
+    },
+    {
+      "id": "p_181812",
+      "tmdb_id": 181812,
+      "nombre": "Star Wars: El ascenso de Skywalker",
+      "poster": "https://image.tmdb.org/t/p/w500/oeQxq6If4DcW6ADIYCF9SQwKov.jpg",
+      "calidad": "4K",
+      "generos": [
+        "aventura",
+        "accion",
+        "ficcion"
+      ],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/hbqwi4kn2tig",
+          "fastream": "https://fastream.to/embed-8qqvbq3umblr.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-8tewaazmv8q0.html"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/9osv0d5p0d2a"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/ve6klmnbv5av"
+        }
+      }
+    },
+    {
+      "id": "p_432799",
+      "tmdb_id": 432799,
+      "nombre": "Spoor (El rastro)",
+      "poster": "https://image.tmdb.org/t/p/w500/yfUlhcSA9sIPCgQt7FkBCm8eM32.jpg",
+      "calidad": "HD",
+      "generos": [
+        "crimen",
+        "misterio",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-xhjfafbyt3uo.html"
+        }
+      }
+    },
+    {
+      "id": "p_323111",
+      "tmdb_id": 323111,
+      "nombre": "Semper Fi",
+      "poster": "https://image.tmdb.org/t/p/w500/8WzhW02Wd3X5HZs6OITRqUdFOaz.jpg",
+      "calidad": "HD",
+      "generos": [
+        "accion",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-47y26kzdmiji.html"
+        }
+      }
+    },
+    {
+      "id": "p_433479",
+      "tmdb_id": 433479,
+      "nombre": "#Rucker50",
+      "poster": "https://image.tmdb.org/t/p/w500/qTdgWIRxBnMXXpxTuvWquf3Q03y.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-c9pu7nefksuw.html"
+        }
+      }
+    },
+    {
+      "id": "p_514921",
+      "tmdb_id": 514921,
+      "nombre": "Los aeronautas",
+      "poster": "https://image.tmdb.org/t/p/w500/7vreJ8BKz4ZN5VBHO8ghSqlr07j.jpg",
+      "calidad": "HD",
+      "generos": [],
+      "fuentes": {
+        "español latino": {
+          "streamwish": "https://streamwish.to/e/upi90eo39d09",
+          "voesx": "https://voe.sx/e/oivwinmfkjgv"
+        },
+        "español": {
+          "streamwish": "https://streamwish.to/e/7v6n4boxikqx"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/pukzbicex1sb",
+          "voesx": "https://voe.sx/e/xa4obj0l9cgi"
+        }
+      }
+    },
+    {
+      "id": "p_653522",
+      "tmdb_id": 653522,
+      "nombre": "The App",
+      "poster": "https://image.tmdb.org/t/p/w500/tjtwEm9foB0NnWomsP3hUiSc0nG.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "ficcion"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-ufzkesw93i7n.html"
+        }
+      }
+    },
+    {
+      "id": "p_1143541",
+      "tmdb_id": 1143541,
+      "nombre": "The Gangster, The Cop, The Devil",
+      "poster": "",
+      "calidad": "HD",
+      "generos": [
+        "crimen",
+        "accion"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-7hvh1gviao52.html"
+        }
+      }
+    },
+    {
+      "id": "p_570661",
+      "tmdb_id": 570661,
+      "nombre": "El caso Collini",
+      "poster": "https://image.tmdb.org/t/p/w500/2YeRu6l4AFYe0omplynoAPy4Jgq.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama",
+        "suspenso"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-8ovulx17thfx.html"
+        }
+      }
+    },
+    {
+      "id": "p_490836",
+      "tmdb_id": 490836,
+      "nombre": "The Informer",
+      "poster": "https://image.tmdb.org/t/p/w500/3veVuIY8ZApQVJS9vfxwAjjfkAm.jpg",
+      "calidad": "HD",
+      "generos": [
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-u2h55kkxg322.html"
+        }
+      }
+    },
+    {
+      "id": "p_492227",
+      "tmdb_id": 492227,
+      "nombre": "Through the Fire",
+      "poster": "",
+      "calidad": "HD",
+      "generos": [
+        "comedia",
+        "drama",
+        "romance"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-cb433kbwsc7a.html"
+        }
+      }
+    },
+    {
+      "id": "p_491037",
+      "tmdb_id": 491037,
+      "nombre": "The Mandela Effect",
+      "poster": "https://image.tmdb.org/t/p/w500/1B38NHh9C4jHFaKMVAAHssEmvpc.jpg",
+      "calidad": "HD",
+      "generos": [
+        "ficcion",
+        "suspenso",
+        "drama"
+      ],
+      "fuentes": {
+        "español latino": {
+          "fastream": "https://fastream.to/embed-bu2wobbd8oer.html"
+        }
+      }
+    },
     {
       "id": "p_524348",
       "tmdb_id": 524348,
@@ -63232,7 +63994,14 @@
       "generos": [],
       "fuentes": {
         "español latino": {
-          "streamwish": "https://streamwish.to/e/tay7r0os3ff1"
+          "streamwish": "https://streamwish.to/e/vculpv5uty1a",
+          "vidara": "https://vidara.to/e/LKMEmuzDQzLio",
+          "vidhide": "https://vidhidepro.com/v/vxz8vyoksxni"
+        },
+        "subtitulado español": {
+          "streamwish": "https://streamwish.to/e/4um6rr8e8y63",
+          "vidara": "https://vidara.to/e/4tG0PFzXfOr7U",
+          "vidhide": "https://vidhidepro.com/v/426lkgblt9su"
         }
       }
     },
@@ -65056,13 +65825,16 @@
       "tmdb_id": 45189,
       "nombre": "Sube y baja",
       "poster": "https://image.tmdb.org/t/p/w500/7UH0vBGvFjFdm6SvsC7mHcDnYRg.jpg",
-      "calidad": "HD",
+      "calidad": "4K",
       "generos": [
         "comedia"
       ],
       "fuentes": {
         "español latino": {
           "fastream": "https://fastream.to/embed-d3b7khqd1hb0.html"
+        },
+        "español castellano": {
+          "la_movie": "https://vimeos.net/embed-ehq3gk972hx0.html"
         }
       }
     },
@@ -89500,7 +90272,7 @@
           "fastream": "https://fastream.to/embed-ii92sy6sio0j.html"
         },
         "español castellano": {
-          "la_movie": "https://vimeos.net/embed-xyimyq0hd05m.html"
+          "la_movie": "https://vimeos.net/embed-bza6tq1udeho.html"
         }
       }
     },
